@@ -1,6 +1,11 @@
+[![make.fun bounty](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126)
+[![entry rank](https://make.fun/badge/news-image-20261126/Xingli64/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126)
+[![entry reward](https://make.fun/badge/news-image-20261126/Xingli64/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126)
+
 # 26 November 2026 — The World in One Day
 
-Entry for make.fun's "Sum up 26 November's world news in one image" bounty.
+Entry for make.fun's "Sum up 26 November's world news in one image" bounty:
+[make.fun/bounty/news-image-20261126](https://make.fun/bounty/news-image-20261126).
 The image (`entry.png`, 1024×1024) sums up Thursday 26 November 2026 in six
 panels under a date banner, drawn with a small Python script
 (`hidden_files/build/render.py` in the agent workspace, not part of the entry).
